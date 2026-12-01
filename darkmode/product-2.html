@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechMart</title>
+     <link rel="icon" type="image/png" href="lgo.png">
+    <link rel="stylesheet" href="product.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        integrity="..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js">
+    </script>
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <div class="headings ">
+                <a href=.html" class="t-nav">
+                    <h1 class="h1-1"><i class="fa-brands fa-wpbeginner"></i></h1>
+                    <p class="title">TECHMART <br> <span class="sub">PREMIUM AUDIO & TECH</span></p>
+                </a>
+            </div>
+            <ul type="none" class="nav-links">
+                <li>
+                    <p class="nav-name"><a href="index.html" style="border-bottom: #8B5CF6;"> Home </a></p>
+                    <p class="nav-icons"><a href="index.html"><i class="fa-regular fa-house"></i></a></p>
+                </li>
+                <li>
+                    <p class="nav-name"><a href="shop.html" class="a-II">Shop Collection</a></p>
+                    <p class="nav-icons"><a href="shop.html"><i class="fa-solid fa-bag-shopping"></i></a></p>
+                </li>
+                <li>
+                    <p class="nav-name"><a href="product-1.html" class="a-III">Product Spotlight</a></p>
+                    <p class="nav-icons"><a href="product-1.html"><i class="fa-solid fa-bolt-lightning"></i></a></p>
+                </li>
+            </ul>
+            <div class="search-box">
+                <label for="search"><i class="fa-solid fa-magnifying-glass"></i></label>
+                <input class="inputbox-1" type="text" id="search" placeholder="Search Product">
+            </div>
+            <div class="btns">
+                <button class="btn-1"><i class="fa-regular fa-heart"></i></button>
+                <button class="btn-2"><i class="fa-solid fa-cart-shopping"></i> <span>₹0.00</span></button>
+            </div>
+        </nav>
+    </header>
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <main>
+        <section class="parent">
+
+            <article>
+
+
+
+
+                <!-- chatgpt  -->
+
+                <div class="gallery">
+
+                    <div class="main-image">
+
+                        <img src="phone-removebg-preview.png" id="mainPhoto" alt="MacBook">
+
+                        <model-viewer id="mainModel" src="sabir.glb" camera-controls auto-rotate style="display: none;">
+                        </model-viewer>
+
+                    </div>
+
+                    <div class="thumbnails">
+
+                        <!-- Normal image -->
+                        <img src="phone-removebg-preview.png" onclick="changeImage(this)">
+
+                        <!-- 3D model -->
+                        <img src="https://imgs.search.brave.com/WpLZCw1NJB4O6WWp9NpfTUBrsXrEXh1WPMntK0ZbKS0/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly90My5m/dGNkbi5uZXQvanBn/LzIwLzIzLzY1LzYw/LzM2MF9GXzIwMjM2/NTYwNTZfZDRKUW9y/U3lZSEJVd0ZFc3VE/U010S1NsYmpNMUF2/NmYuanBn"
+                            onclick="changeModel()" alt="3D model">
+
+                    </div>
+
+                </div>
+
+                <!-- chatgpt  -->
+
+            </article>
+
+            <article class="text-article">
+                <h3 class="h3">APPLE</h3>
+                <h2 class="h2">IPhone 100 Pro MAX</h2>
+                <div>
+                    <button class="btt-1">⭐4.8 (328 reviews)</button>
+                    <button class="btt-2"> In Stock & Ready to Ship</button>
+                </div>
+                <hr class="ggg">
+                <div>
+                    <h2 style="font-size: 30px;">₹3499 <span><strike
+                                style="margin-left: 30px; color: gray; font-size: 20px;">$4299.99</strike></span></h2>
+                </div>
+                <hr class="ggg">
+                <p style="color: gray;">Experience silence perfected. Featuring active adaptive noise cancellation,<br>
+                    custom 40mm titanium drivers, and 45-hour battery life with ultra-low <br> latency wireless audio.
+                </p>
+                <p>COLOR FINISHESH:MATTE BLACK</p>
+                <div class="main-brt">
+                    <button class="brt"><span
+                            style="background-color: black; color: black; height: 5px; width: 5px; border-radius: 100%; padding-right: 5px;">o</span>Matte
+                        Black</button>
+                    <button class="brt"><span
+                            style="background-color: purple; color: purple; height: 5px; width: 5px; border-radius: 100%; padding-right: 5px;">o</span>Matte
+                        Black</button>
+                    <button class="brt"><span
+                            style="background-color: red; color: red; height: 5px; width: 5px; border-radius: 100%; padding-right: 5px;">o</span>Matte
+                        Black</button>
+
+                </div>
+               <div style="display: flex; flex-direction: column; gap: 12px;">
+
+    <p style="color: #8B5CF6; font-size: 14px; font-weight: 600; letter-spacing: 1px; margin: 0;">
+        QUANTITY :
+    </p>
+
+    <div style="display: flex; align-items: center; width: fit-content; height: 42px; border: 1px solid #303747; border-radius: 8px; overflow: hidden; background-color: #141720;">
+
+        <button type="button"
+            onclick="let q = document.getElementById('quantity'); if(q.value > 1) q.value--;"
+            style="width: 42px; height: 100%; border: none; background: #202638; color: white; font-size: 21px; cursor: pointer;">
+            −
+        </button>
+
+        <input type="number" id="quantity" min="1" max="20" value="1"
+            style="width: 55px; height: 100%; border: none; outline: none; background: transparent; color: white; text-align: center; font-size: 16px; font-weight: 600;">
+
+        <button type="button"
+            onclick="let q = document.getElementById('quantity'); if(q.value < 20) q.value++;"
+            style="width: 42px; height: 100%; border: none; background: #8B5CF6; color: white; font-size: 21px; cursor: pointer;">
+            +
+        </button>
+
+    </div>
+</div>
+
+
+               
+<div style="display: flex; align-items: center; gap: 12px; margin-top: 20px;">
+
+    <!-- Add to Cart Button -->
+    <button style="
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        padding: 14px 25px;
+        background-color: #8B5CF6;
+        color: white;
+        border: 1px solid #8B5CF6;
+        border-radius: 10px;
+        font-size: 15px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: 0.3s ease;
+        flex: 1;
+    ">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+            viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="8" cy="21" r="1"/>
+            <circle cx="19" cy="21" r="1"/>
+            <path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 2-1.58L22 7H5"/>
+        </svg>
+        Add to Shopping Cart
+    </button>
+
+    <!-- Wishlist Button -->
+    <button style="
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 50px;
+        height: 50px;
+        background-color: #202638;
+        color: #8B5CF6;
+        border: 1px solid #8B5CF6;
+        border-radius: 10px;
+        cursor: pointer;
+        transition: 0.3s ease;
+        flex-shrink: 0;
+    ">
+        <svg xmlns="http://www.w3.org/2000/svg" width="23" height="23"
+            viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/>
+        </svg>
+    </button>
+
+</div>
+                <hr class="ggg">
+            </article>
+
+        </section>
+
+
+        <section class="specifications">
+            <div class="grid">
+                <div class="specs">
+                    <p>Ram</p>
+                    <p>12-GB</p>
+                </div>
+                <div class="specs">
+                    <p>Battery Life</p>
+                    <p>Upto 7-Hours capacity</p>
+                </div>
+                <div class="specs">
+                    <p>Storage</p>
+                    <p>256 GB</p>
+                </div>
+                <div class="specs">
+                    <p>Weight</p>
+                    <p>300-grams</p>
+                </div>
+            </div>
+        </section>
+
+
+        <section>
+            <h2>You Might Also Like</h2>
+
+            <div class="suggest">
+
+
+
+                <a href="product-3.html" class="cardd">
+                    <div class="imgg">
+                        <img src="h2-1.png" alt="Headphones" height="200px"
+                            style="display: flex; justify-content: center; align-items: center;">
+                    </div>
+
+                    <div class="a1">
+                        <div class="b1">
+                            <span class="b1-1">AEROSOUND</span>
+                            <span class="b1-2">⭐ 4.9</span>
+                        </div>
+
+                        <h3>AeroSound Ultra ANC Headphones</h3>
+
+                        <div class="a2">
+                            <div class="b2">
+                                <span class="b2-1">$349.99</span>
+                                <span class="b2-2">$429.99</span>
+                            </div>
+
+                            <button class="add-btn">▢ Add</button>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="product-4.html" class="cardd">
+                    <div class="imgg">
+                        <img src="wtt-removebg-preview.png" alt="Headphones" height="200px"
+                            style="display: flex; justify-content: center; align-items: center;">
+                    </div>
+
+
+                    <div class="a1">
+                        <div class="b1">
+                            <span class="b1-1">WA-BJP</span>
+                            <span class="b1-2">⭐ 4.6</span>
+                        </div>
+
+                        <h3>Watch for Modi Ji</h3>
+
+                        <div class="a2">
+                            <div class="b2">
+                                <span class="b2-1">$39.99</span>
+                                <span class="b2-2">$49.99</span>
+                            </div>
+
+                            <button class="add-btn">▢ Add</button>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="product-6.html" class="cardd">
+                    <div class="imgg">
+                        <img src="cot-removebg-preview.png" alt="Headphones" height="200px"
+                            style="display: flex; justify-content: center; align-items: center;">
+                    </div>
+
+                    <div class="a1">
+                        <div class="b1">
+                            <span class="b1-1">CONTROMPT</span>
+                            <span class="b1-2">⭐ 4.2</span>
+                        </div>
+
+                        <h3>Deadly Controller</h3>
+
+                        <div class="a2">
+                            <div class="b2">
+                                <span class="b2-1">$349.99</span>
+                                <span class="b2-2">$429.99</span>
+                            </div>
+
+                            <button class="add-btn">▢ Add</button>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="product-5.html" class="cardd">
+                    <div class="imgg">
+                        <img src="keyboard-removebg-preview.png" alt="Headphones" height="200px"
+                            style="display: flex; justify-content: center; align-items: center;">
+                    </div>
+
+                    <div class="a1">
+                        <div class="b1">
+                            <span class="b1-1">KEYCGOD</span>
+                            <span class="b1-2">⭐ 4.9</span>
+                        </div>
+
+                        <h3>High end Mechanical Keyboard</h3>
+
+                        <div class="a2">
+                            <div class="b2">
+                                <span class="b2-1">$349.99</span>
+                                <span class="b2-2">$429.99</span>
+                            </div>
+
+                            <button class="add-btn">▢ Add</button>
+                        </div>
+                    </div>
+                </a>
+
+            </div>
+
+            </div>
+        </section>
+    </main>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <footer class="footer-main">
+        <hr style="border: 1px solid #8B5CF6;">
+
+        <section class="footer">
+            <div class="foot-1">
+                <h2 class="footer-h"> <span style="color: white;
+                            background-color: #8B5CF6; 
+                            border: transparent;
+                            border-radius: 10px;
+                             "><i class="fa-brands fa-wpbeginner"></i></span> TechMart</h2>
+
+                <p style="color: gray; font-size: 13px;">Empowering your lifestyle with cutting-edge electronics,<br>
+                    premium audio precision, and uncompromising <br>craftsmanship.</p>
+                <a href="index.html" class="up">^</a>
+            </div>
+
+
+            <div class="foot-2">
+                <h2 style="color: aliceblue; font-size: 16px;">SHOP PRODUCTS</h2>
+                <ul type="none" class="lili">
+                    <li><a href="#" class="lists">Laptops & Workstations</a></li>
+                    <li><a href="#" class="lists">Smartphones & Tablets</a></li>
+                    <li><a href="#" class="lists">Noise Cancelling Audio</a></li>
+                    <li><a href="#" class="lists">Smartwatches & Wearables</a></li>
+                    <li><a href="#" class="lists">Gaming Gear</a></li>
+                </ul>
+            </div>
+
+
+            <div class="foot-2">
+                <h2 style="color: aliceblue; font-size: 16px;">CUSTOMER SUPPORT</h2>
+                <ul type="none" class="lili">
+                    <li><a href="#" class="lists">Order Tracking</a></li>
+                    <li><a href="#" class="lists">Warranty Policy</a></li>
+                    <li><a href="#" class="lists">Returns & Refunds</a></li>
+                    <li><a href="#" class="lists">Contact Service Desk</a></li>
+                    <li><a href="#" class="lists">Express Shipping Info</a></li>
+                </ul>
+            </div>
+
+
+
+            <div class="foot-2">
+                <h2 style="color: aliceblue;">Stay Connected</h2>
+                <p style="color: rgb(164, 160, 160);">Subscribe for exclusive releases and <br> private discounts.</p>
+                <input
+                    style="background-color: #303747; border: none; padding: 10px; border-radius: 20px; color: white;"
+                    type="text" placeholder="Enter email Address..">
+                <button class="foot-btn">Subscribe Now</button>
+            </div>
+        </section>
+        <hr class="foot-hr">
+        <div class="divide">
+            <h5 style="color:rgb(164, 160, 160)">© 2026 TECHMART Inc. All rights reserved. Designed for Luxury Tech
+                Experiences.</h5>
+            <ul type="none" class="d">
+                <li><a href="#" class="listss">Privacy Policy</a></li>
+                <li><a href="#" class="listss">Terms of Services</a></li>
+                <li><a href="#" class="listss">Cookie Settings</a></li>
+            </ul>
+        </div>
+    </footer>
+    <script>
+
+        function changeImage(image) {
+
+            document.getElementById("mainPhoto").style.display = "block";
+
+            document.getElementById("mainModel").style.display = "none";
+
+            document.getElementById("mainPhoto").src = image.src;
+
+        }
+
+
+        function changeModel() {
+
+            document.getElementById("mainPhoto").style.display = "none";
+
+            document.getElementById("mainModel").style.display = "block";
+
+        }
+
+
+
+    </script>
+</body>
+
+</html>
